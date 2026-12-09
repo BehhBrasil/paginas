@@ -322,15 +322,26 @@ footer{padding:40px 20px 120px;text-align:center;color:var(--mute);font-size:14p
 h1,h2,h3,.btn,.lower b,.it{text-wrap:balance}p,li,.lead,summary{text-wrap:pretty}.btn{text-align:center}
 h2>em.s{display:block}.sc-azul h2>em.s{display:inline}@media (max-width:820px){.hl,.cdl{text-wrap:balance}
 .rw .mk-lap{width:calc(100% - 40px)}.mk-lap .base{margin:0 -18px}.kitmk .lower{display:none}.kitmk .mk-lap{width:250px}}
+.when{display:inline-flex;align-items:center;gap:16px;background:rgba(255,255,255,.06);border:1px solid var(--line2);border-radius:20px;padding:10px 20px 10px 10px;margin-bottom:24px;backdrop-filter:blur(6px)}
+.calt{width:72px;border-radius:14px;overflow:hidden;background:#fff;color:var(--ink);text-align:center;box-shadow:0 8px 20px rgba(0,0,0,.35);flex:none}
+.calt span{display:block;background:var(--coral);color:var(--ink);font:800 12px Unbounded,sans-serif;text-transform:uppercase;letter-spacing:.12em;padding:5px 0}
+.calt b{display:block;font:800 34px/1 Unbounded,sans-serif;padding-top:6px;letter-spacing:-.04em}.calt em{display:block;font:700 11px "DM Sans";font-style:normal;text-transform:uppercase;letter-spacing:.14em;color:var(--soft);padding:2px 0 7px}
+.wtx{display:flex;flex-direction:column;gap:2px}.wtx strong{font:800 22px/1.15 Unbounded,sans-serif;color:#fff;letter-spacing:-.02em}.wtx small{font-size:14px;color:var(--mute)}
+.onair2{display:inline-flex;align-items:center;gap:7px;font:700 11px Unbounded,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--lime)}.onair2 i{width:8px;height:8px;border-radius:50%;background:#FF3B30;animation:blink 1.2s infinite}
+mark.grifo{background:linear-gradient(transparent 52%,var(--lime) 52%,var(--lime) 92%,transparent 92%);color:inherit;padding:0 2px;font-weight:700}
+.dark mark.grifo,.hero mark.grifo,.band.dark mark.grifo{background:linear-gradient(transparent 52%,rgba(226,243,106,.35) 52%,rgba(226,243,106,.35) 92%,transparent 92%);color:#fff}
+.sc-parede mark.grifo{background:linear-gradient(transparent 52%,rgba(255,255,255,.7) 52%,rgba(255,255,255,.7) 92%,transparent 92%)}
+b.kw{color:var(--coral2);font-weight:800}
+.nw{white-space:nowrap}
+@media (max-width:820px){.sc-parede h2{font-size:clamp(22px,6.6vw,30px)}.when{display:flex;width:100%;padding:10px 14px 10px 10px}.wtx strong{font-size:20px}}
 </style>
 </head>
 <body>
 
-<div class="proofbar">Mais de <b>6 mil alunas</b> em +10 países já aprenderam com a Rafa. <a href="#ingresso">Quero a minha vaga →</a></div>
 
 <header class="band hero"><div class="hbg" aria-hidden="true"><img src="img/rafa-topo.webp" alt=""></div><div class="wrap hg">
   <div>
-    <div class="live"><i></i>Ao vivo · Domingo, 10 de janeiro · 14h às 18h</div>
+    <div class="when"><div class="calt"><span>Jan</span><b>10</b><em>Dom</em></div><div class="wtx"><span class="onair2"><i></i>Ao vivo e online</span><strong>Das 14h às 18h</strong><small>Horário de Brasília · 4 horas comigo</small></div></div>
     <h1>Seu 2027 inteiro planejado em <em class="s">uma tarde.</em></h1>
     <p class="lead">Uma tarde ao vivo pra você organizar o ano do seu negócio: pra onde vai o seu dinheiro, como fica a sua semana, como cuidar das clientes sem esperar que elas chamem e o que postar em cada mês. Serve pra quem está começando e pra quem já tem salão com equipe.</p>
     <div class="cta-row"><a class="btn" href="#ingresso">Quero planejar o meu 2027!</a></div>
@@ -351,7 +362,7 @@ h2>em.s{display:block}.sc-azul h2>em.s{display:inline}@media (max-width:820px){.
     <div>
       <span class="eyebrow">Monte o seu 2027 do jeito certo</span>
       <h2>Três passos pra tirar o ano <em class="s">da bagunça!</em></h2>
-      <p class="lead" style="margin-top:18px;color:var(--soft)">Você enxerga onde está, organiza a sua semana e coloca o ano inteiro no calendário. Tudo numa tarde, com os modelos prontos pra preencher.</p>
+      <p class="lead" style="margin-top:18px;color:var(--soft)">Você enxerga onde está, organiza a sua semana e coloca o ano inteiro no calendário. Tudo numa tarde, com <mark class="grifo">os modelos prontos pra preencher</mark>.</p>
     </div>
     <svg class="tri" viewBox="0 0 420 380" aria-hidden="true">
       <path id="trip" d="M210 48 L375 330 L45 330 Z" fill="none" stroke="var(--coral)" stroke-width="2.5" stroke-dasharray="8 9" stroke-linejoin="round"><animate attributeName="stroke-dashoffset" from="0" to="-170" dur="4s" repeatCount="indefinite"/></path>
@@ -364,15 +375,15 @@ h2>em.s{display:block}.sc-azul h2>em.s{display:inline}@media (max-width:820px){.
     </svg>
   </div>
   <div class="steps">
-    <div class="step" style="--c:var(--lime)"><span class="k">1</span><h3>Enxergar</h3><p>Pra onde o seu dinheiro está indo e quem são as suas clientes de verdade: as fixas, as novas e as que sumiram.</p></div>
-    <div class="step" style="--c:var(--lilac)"><span class="k">2</span><h3>Organizar</h3><p>A sua semana: dias de atendimento, dias de tarefa, folga e, se for o seu caso, o lugar da equipe ou das turmas.</p></div>
-    <div class="step" style="--c:#FF9B7A"><span class="k">3</span><h3>Planejar</h3><p>Os 12 meses no calendário: as datas que mexem com o seu negócio, as ações de cada mês e o que postar.</p></div>
+    <div class="step" style="--c:var(--lime)"><span class="k">1</span><h3>Enxergar</h3><p>Pra onde o seu <b class="kw">dinheiro</b> está indo e quem são as suas <b class="kw">clientes</b> de verdade: as fixas, as novas e as que sumiram.</p></div>
+    <div class="step" style="--c:var(--lilac)"><span class="k">2</span><h3>Organizar</h3><p>A sua <b class="kw">semana</b>: dias de atendimento, dias de tarefa, <b class="kw">folga</b> e, se for o seu caso, o lugar da <b class="kw">equipe</b> ou das <b class="kw">turmas</b>.</p></div>
+    <div class="step" style="--c:#FF9B7A"><span class="k">3</span><h3>Planejar</h3><p>Os <b class="kw">12 meses</b> no calendário: as datas que mexem com o seu negócio, as <b class="kw">ações</b> de cada mês e <b class="kw">o que postar</b>.</p></div>
   </div>
 </div></section>
 
 <section class="scene sc-parede"><img src="img/rafa-parede.webp" alt="Rafa sorrindo olhando o celular, sentada em frente a uma parede cor de pêssego"><div class="sc-txt">
-  <h2>Não falta trabalho. <em class="s">Falta o ano na sua frente.</em></h2>
-  <p class="lead">Você atende, responde, posta, compra material e ainda tenta dar conta da casa. Tudo é urgente, tudo é em cima da hora, e no fim do mês o dinheiro entrou e saiu sem você saber pra onde. Isso não se resolve trabalhando mais. Resolve quando cada semana já tem o seu lugar no ano.</p>
+  <h2><span class="nw">Não falta trabalho.</span> <em class="s">Falta o ano na sua frente.</em></h2>
+  <p class="lead">Você atende, responde, posta, compra material e ainda tenta dar conta da casa. Tudo é urgente, tudo é em cima da hora, e no fim do mês <mark class="grifo">o dinheiro entrou e saiu sem você saber pra onde</mark>. Isso não se resolve trabalhando mais. <b>Resolve quando cada semana já tem o seu lugar no ano.</b></p>
 </div></section>
 
 <section class="band dark"><div class="wrap">
@@ -381,7 +392,7 @@ h2>em.s{display:block}.sc-azul h2>em.s{display:inline}@media (max-width:820px){.
   <div>
   <span class="eyebrow">O que você vai fazer na prática</span>
   <h2>Quatro horas, quatro partes. <em class="s">Cada uma termina com algo pronto.</em></h2>
-  <p class="lead">Os modelos já vêm prontos, então você preenche em vez de montar do zero. Vale pra quem está começando, pra quem tem salão com equipe e pra quem quer ensinar. No fim, perguntas ao vivo.</p>
+  <p class="lead">Os modelos já vêm prontos, então você <mark class="grifo">preenche em vez de montar do zero</mark>. Vale pra quem está começando, pra quem tem salão com equipe e pra quem quer ensinar. No fim, perguntas ao vivo.</p>
   <figure class="clean mob-only"><img src="img/rafa-f6.webp" alt="" style="aspect-ratio:16/10;object-position:52% 62%"></figure>
   <div class="hours" id="hours"></div>
   </div>
@@ -402,7 +413,7 @@ h2>em.s{display:block}.sc-azul h2>em.s{display:inline}@media (max-width:820px){.
 
 <section class="band dark"><div class="wrap statement">
   <h2>Não é sobre fazer mais. <em class="s">É sobre saber o que fazer em cada semana.</em></h2>
-  <p class="lead">Você já trança bem. O que falta é um jeito de organizar o negócio que caiba na sua rotina, pra parar de decidir tudo em cima da hora.</p>
+  <p class="lead"><b>Você já trança bem.</b> O que falta é <mark class="grifo">um jeito de organizar o negócio</mark> que caiba na sua rotina, pra parar de decidir tudo em cima da hora.</p>
 </div></section>
 
 <section class="band"><div class="wrap">
