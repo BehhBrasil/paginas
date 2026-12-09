@@ -334,14 +334,40 @@ mark.grifo{background:linear-gradient(transparent 52%,var(--lime) 52%,var(--lime
 b.kw{color:var(--coral2);font-weight:800}
 .nw{white-space:nowrap}
 @media (max-width:820px){.sc-parede h2{font-size:clamp(22px,6.6vw,30px)}.when{display:flex;width:100%;padding:10px 14px 10px 10px}.wtx strong{font-size:20px}}
+.kick2{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px 10px;background:var(--lime);color:var(--ink);border-radius:999px;padding:8px 16px;font:700 14px "DM Sans";margin-bottom:22px;transform:rotate(-1.5deg)}
+.kick2 .onair2{color:var(--ink)}.kick2 .sep{opacity:.5}
+.stk{position:absolute;z-index:2;right:6%;top:8%;width:132px;height:132px;border-radius:50%;background:var(--coral);box-shadow:0 14px 30px rgba(0,0,0,.4);transform:rotate(10deg)}
+.stk svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 14s linear infinite}.stk text{font:800 11.5px Unbounded,sans-serif;letter-spacing:2.2px;fill:var(--ink)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.stk-in{position:absolute;inset:26px;border-radius:50%;background:var(--ink);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.stk-in small{font:700 10px Unbounded,sans-serif;letter-spacing:.15em;color:var(--lime)}.stk-in b{font:800 34px Unbounded,sans-serif;letter-spacing:-.04em}.stk-in span{font:700 11px Unbounded,sans-serif;letter-spacing:.15em}
+.mchips{display:none}
+@media (min-width:821px){.stk{right:5%;top:9%;width:140px;height:140px}}
+@media (max-width:820px){
+.hbg{height:min(122vw,600px)!important}
+.hbg:after{background:linear-gradient(0deg,var(--night) 6%,rgba(22,17,31,.75) 30%,rgba(22,17,31,0) 55%),linear-gradient(180deg,rgba(22,17,31,.25) 0%,rgba(22,17,31,0) 15%)!important}
+.hero .wrap{margin-top:-96px!important}
+.hero h1{font-size:clamp(38px,11vw,48px);line-height:.98;text-shadow:0 4px 24px rgba(0,0,0,.5)}
+.hero h1 em.s{display:inline}
+.stk{width:112px;height:112px;right:4%;top:5%}.stk-in{inset:22px}.stk-in b{font-size:28px}.stk text{font-size:10px;letter-spacing:1.8px}
+.mchips{display:flex;flex-direction:column;align-items:flex-start;gap:8px;position:absolute;z-index:2;left:4%;top:34%}
+.mc{background:#fff;color:var(--ink);font:700 12px "DM Sans";padding:7px 11px;border-radius:10px;box-shadow:0 10px 24px rgba(0,0,0,.35);opacity:0;animation:mcin .6s forwards}
+.m1{animation-delay:.4s;transform:rotate(-3deg)}.m2{animation-delay:1s;margin-left:18px}.m3{animation-delay:1.6s;transform:rotate(2deg)}
+.kick2{font-size:12.5px;margin-bottom:14px;white-space:nowrap;flex-wrap:nowrap;padding:7px 13px}
+.hero .lead{font-size:16px}
+}
+@keyframes mcin{from{opacity:0;translate:-14px 8px}to{opacity:1;translate:0 0}}
 </style>
 </head>
 <body>
 
 
-<header class="band hero"><div class="hbg" aria-hidden="true"><img src="img/rafa-topo.webp" alt=""></div><div class="wrap hg">
+<header class="band hero"><div class="hbg" aria-hidden="true"><img src="img/rafa-topo.webp" alt="">
+  <div class="stk"><svg viewBox="0 0 140 140"><defs><path id="cir" d="M70,70 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0"/></defs><text><textPath href="#cir">AO VIVO · AO VIVO · AO VIVO · AO VIVO · </textPath></text></svg><div class="stk-in"><small>DOM</small><b>10</b><span>JAN</span></div></div>
+  <div class="mchips"><span class="mc m1">✓ dinheiro organizado</span><span class="mc m2">✓ semana pronta</span><span class="mc m3">✓ posts do ano</span></div>
+</div><div class="wrap hg">
   <div>
-    <div class="when"><div class="calt"><span>Jan</span><b>10</b><em>Dom</em></div><div class="wtx"><span class="onair2"><i></i>Ao vivo e online</span><strong>Das 14h às 18h</strong><small>Horário de Brasília · 4 horas comigo</small></div></div>
+    <div class="kick2"><span class="onair2"><i></i>Ao vivo</span><span class="sep">·</span><span>Domingo, 10/01 · 14h às 18h</span></div>
     <h1>Seu 2027 inteiro planejado em <em class="s">uma tarde.</em></h1>
     <p class="lead">Uma tarde ao vivo pra você organizar o ano do seu negócio: pra onde vai o seu dinheiro, como fica a sua semana, como cuidar das clientes sem esperar que elas chamem e o que postar em cada mês. Serve pra quem está começando e pra quem já tem salão com equipe.</p>
     <div class="cta-row"><a class="btn" href="#ingresso">Quero planejar o meu 2027!</a></div>
