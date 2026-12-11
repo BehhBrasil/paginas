@@ -539,7 +539,7 @@ fbq('track','ViewContent',{content_name:'Masterclass Planejamento 2027'});
 <script>
 {
 const $=id=>document.getElementById(id);
-const BUY='https://pay.kiwify.com.br/OTqm1zM';
+const BUY=(()=>{const u=new URL('https://pay.kiwify.com.br/OTqm1zM'),q=new URLSearchParams(location.search);q.forEach((v,k)=>{if(/^(utm_|src$|sck$|fbclid$)/.test(k))u.searchParams.set(k,v)});if(!u.searchParams.has('utm_source')&&!u.searchParams.has('src'))u.searchParams.set('src','organico');return u.toString()})();
 $('buy').href=BUY;
 
 const T=['Dinheiro organizado','Semana-modelo','Clientes organizadas','Posts do ano decididos','Ano no calendário','Ao vivo no dia 10'];
