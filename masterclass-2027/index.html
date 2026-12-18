@@ -366,6 +366,7 @@ b.kw{color:var(--coral2);font-weight:800}
 .hero h1 em.s{color:var(--coral2)!important;display:block!important;white-space:nowrap}
 .hero .lead{color:var(--soft)!important;max-width:34ch;margin-top:16px}
 .kick3{display:flex;align-items:center;gap:10px;font:700 14px "DM Sans";color:var(--ink);margin:0 0 14px}
+.lotenote{margin:14px 0 0;font:500 15px "DM Sans",sans-serif;color:var(--ink)}.lotenote b{color:#B8420F;font-weight:800}
 .kick3 .onair2{background:var(--ink);color:var(--lime);border-radius:99px;padding:5px 11px}
 .hbg:after{background:linear-gradient(90deg,var(--paper) 8%,rgba(246,241,234,.5) 28%,rgba(246,241,234,0) 50%)!important}
 .hbg img{object-position:62% 22%!important}
@@ -405,6 +406,7 @@ fbq('track','ViewContent',{content_name:'Masterclass Planejamento 2027'});
     <h1>O 2027 inteiro do seu salão planejado <em class="s">em uma tarde.</em></h1>
     <p class="lead">Dinheiro, semana, clientes e posts do ano organizados numa masterclass ao vivo, com os modelos prontos pra preencher.</p>
     <div class="cta-row"><a class="btn" href="#ingresso">Quero planejar o meu 2027!</a></div>
+    <p class="lotenote" id="hlote"><b>R$ 147 só até domingo, 20/12.</b> Depois, R$ 197.</p>
   </div>
 </div></header>
 
@@ -621,7 +623,7 @@ $('faq').innerHTML=F.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></
 const LOTE=Date.parse('2026-12-20T23:59:59-03:00'),END=Date.parse('2027-01-10T14:00:00-03:00'),p2=x=>String(x).padStart(2,'0');
 const lote1=Date.now()<=LOTE;
 document.querySelectorAll('.pv').forEach(e=>e.textContent=lote1?'147':'197');document.querySelectorAll('.pi').forEach(e=>e.textContent=lote1?'14':'19');
-if(!lote1){$('up').remove();$('lote').textContent='2º lote';$('cdl').textContent='As vendas encerram em';$('hl')&&($('hl').textContent='As vendas encerram em')}
+if(!lote1){$('up').remove();$('hlote')&&$('hlote').remove();$('lote').textContent='2º lote';$('cdl').textContent='As vendas encerram em';$('hl')&&($('hl').textContent='As vendas encerram em')}
 function put(pre,s){$(pre+'d').textContent=p2(Math.floor(s/86400));$(pre+'h').textContent=p2(Math.floor(s%86400/3600));$(pre+'m').textContent=p2(Math.floor(s%3600/60));$(pre+'s').textContent=p2(s%60)}
 function tick(){const tgt=Date.now()<=LOTE?LOTE:END,s=Math.max(0,Math.floor((tgt-Date.now())/1000));if($('hd'))put('h',s);$('cdd').textContent=p2(Math.floor(s/86400));$('cdh').textContent=p2(Math.floor(s%86400/3600));$('cdm').textContent=p2(Math.floor(s%3600/60));$('cds').textContent=p2(s%60)}
 tick();setInterval(tick,1000);
