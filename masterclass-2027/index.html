@@ -490,10 +490,20 @@ b.kw{color:var(--coral2);font-weight:800}
 .step h3,.pc h3,.ticket h3,.faq summary,.sc-txt h3{font-family:"Instrument Serif",serif!important;font-weight:400!important;letter-spacing:-.005em}
 .step h3,.pc h3{font-size:26px!important}
 .ticket h3{font-size:30px!important}
-.eyebrow{display:flex!important;align-items:center;justify-content:center;gap:12px;font-size:11px!important;letter-spacing:.2em!important}
+.eyebrow{display:flex!important;align-items:center;justify-content:center;gap:12px;font-size:11px!important;letter-spacing:.14em!important;white-space:nowrap}
 .eyebrow:before,.eyebrow:after{content:"";height:1px;width:22px;background:currentColor;opacity:.55}
-.tri-row .eyebrow,.sc-txt .eyebrow,.learn2 .eyebrow{justify-content:flex-start}.tri-row .eyebrow:before,.sc-txt .eyebrow:before,.learn2 .eyebrow:before{display:none}
+.tri-row .eyebrow,.sc-txt .eyebrow,.learn2 .eyebrow{justify-content:flex-start}.tri-row .eyebrow:before,.sc-txt .eyebrow:before,.learn2 .eyebrow:before,.tri-row .eyebrow:after,.sc-txt .eyebrow:after,.learn2 .eyebrow:after{display:none}
 .step,.pc,.ticket,details{transition:transform .35s,box-shadow .35s}
+.sw10{grid-column:1/-1;margin:6px calc(-1*max(5vw,20px)) 0}
+.sw10 .h7sw{text-align:center;margin:8px 0 12px}
+.row10{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px max(5vw,20px) 14px;scrollbar-width:none}.row10::-webkit-scrollbar{display:none}
+.m10{flex:0 0 80%;max-width:330px;scroll-snap-align:center;background:#FBF7F1;color:var(--ink);border-radius:18px;padding:12px 12px 18px;text-align:left;box-shadow:0 24px 40px -26px rgba(0,0,0,.7)}
+.im10{height:230px;border-radius:12px;background:repeating-linear-gradient(90deg,rgba(22,17,31,.035) 0 18px,transparent 18px 36px),#EFE6D8;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:4px}
+.im10 img{max-width:100%;max-height:100%;display:block}
+.m10 .b7top{padding:12px 4px 0}.m10 .b7n{font-size:26px}
+.m10 h3{font:400 26px/1.05 "Instrument Serif",serif;margin:2px 4px 0}
+.m10 p{font:400 15px/1.45 "DM Sans";color:var(--soft);margin:6px 4px 0}
+@media (min-width:821px){.sw10{margin:6px 0 0}.row10{display:grid;grid-template-columns:repeat(4,1fr);overflow:visible;padding:4px 0 14px}.m10{max-width:none}.sw10 .h7sw span{display:none}}
 @media (prefers-reduced-motion:reduce){.rv7{opacity:1;transform:none}}
 </style>
 <!-- Meta Pixel -->
@@ -734,8 +744,7 @@ const svg=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-
 const sm=[['book','Planner 2027 da Trancista','As metas com o número de cada uma.'],['cash','Planilha do Dinheiro','O caixa do salão separado do de casa.'],['clock','Semana-modelo','Atendimento, tarefa e folga no lugar.'],['cal','Calendário 2027','As datas que mexem com o seu salão.']];
 const bn=[['users','Mapa de clientes e mensagens prontas pra chamar cada uma'],['grid','Mapa de posts do ano, um tema por semana'],['chat','Prompts pra IA te lembrar das metas e revisar o mês']];
 $('recv').innerHTML=`<div class="b8 main rv7"><img src="img/rafa-live.webp" alt="Rafa sorrindo entre plantas"><div class="b7top"><span class="b7ic">${svg('live')}</span><span class="b7n">01</span></div><div class="b7tx"><span class="onair7"><i></i>Dom 10/01 · 14h às 18h</span><h3>Aula ao vivo <em>de 4 horas</em></h3><p>Com tempo pras suas perguntas. Fica gravada.</p></div></div>`
-+`<div class="b8 kit rv7"><div class="kit8">${MK.book()}${MK.cash()}${MK.clock()}</div><p>Os modelos chegam <em>prontos pra preencher.</em></p></div>`
-+sm.map((r,i)=>`<div class="b8 sm rv7"><div class="b7top"><span class="b7ic">${svg(r[0])}</span><span class="b7n">${String(i+2).padStart(2,'0')}</span></div><h3>${r[1]}</h3><p>${r[2]}</p></div>`).join('')
++`<div class="sw10"><p class="h7sw">Os modelos chegam prontos pra preencher · arraste <span>→</span></p><div class="row10">${sm.map((r,i)=>`<div class="m10"><div class="im10"><img src="img/mk-${['planner','planilha','semana','calendario'][i]}.webp" alt="${r[1]}" loading="lazy"></div><div class="b7top"><span class="b7n">${String(i+2).padStart(2,'0')}</span></div><h3>${r[1]}</h3><p>${r[2]}</p></div>`).join('')}</div></div>`
 +`<div class="b8 bon rv7"><span class="b7tag">Bônus de quem está ao vivo</span>${bn.map((b,i)=>`<div class="bl8"><span class="b7ic">${svg(b[0])}</span><p><span class="b7n">${String(i+6).padStart(2,'0')}</span> ${b[1]}</p></div>`).join('')}</div>`;
 const io7=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io7.unobserve(e.target)}}),{threshold:.15});document.querySelectorAll('.rv7').forEach(e=>io7.observe(e));
 $('kitmk').innerHTML=MK.book()+MK.live()+MK.clock();
