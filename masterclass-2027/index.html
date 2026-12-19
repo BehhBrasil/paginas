@@ -381,6 +381,17 @@ b.kw{color:var(--coral2);font-weight:800}
 .kick3{font-size:13px}
 .hero{padding-bottom:44px}
 }
+.hpreco{margin:18px 0 0;font:500 18px "DM Sans",sans-serif;color:var(--ink)}.hpreco b{font:800 22px Unbounded,sans-serif;letter-spacing:-.02em}
+.hero .cta-row{margin-top:18px}.grav{font-size:16px;font-weight:700}
+@media (max-width:820px){.hbg{height:min(62vw,400px)!important}.hbg img{object-position:62% 38%!important}.hero .lead{margin-top:12px;line-height:1.45}.hpreco{margin-top:14px;font-size:16px;white-space:nowrap}.hpreco b{font-size:18px}.kitmk{display:none!important}.ticket .r{order:-1;border-top:0!important;border-bottom:3px dashed var(--night)}}
+/* o que leva: cartões logo depois do topo */
+.leva .recv2{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}
+.leva .rw{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:16px;padding:18px;border:1px solid var(--line2);border-radius:22px;background:var(--night2)}
+.leva .rw .mk{order:-1;height:230px;padding:0;overflow:hidden}.leva .mk>*{zoom:.62;flex:none}.leva .rw .mk-lap{width:360px}
+.leva .rt{display:block}.leva .num{display:none}.leva .rw h3{font-size:18px;margin-top:0}.leva .rw p{font-size:15px;line-height:1.5;margin-top:8px}
+@media (max-width:1000px) and (min-width:821px){.leva .recv2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:820px){.leva{padding-top:44px;padding-bottom:44px}.leva .recv2{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:24px calc(-1*max(5vw,20px)) 0;padding:0 max(5vw,20px) 10px}.leva .rw{flex:0 0 76%;max-width:300px;scroll-snap-align:center}.leva .rw .mk{height:210px}}
+.kick3 .onair2{white-space:nowrap;flex:none}@media (max-width:374px){.kick3{font-size:12px;gap:7px;white-space:nowrap}.kick3 .onair2{padding:4px 8px}}
 </style>
 <!-- Meta Pixel -->
 <script>
@@ -403,14 +414,21 @@ fbq('track','ViewContent',{content_name:'Masterclass Planejamento 2027'});
 </div><div class="wrap hg">
   <div>
     <p class="kick3"><span class="onair2"><i></i>Ao vivo</span> Domingo, 10 de janeiro · 14h às 18h</p>
-    <h1>O 2027 inteiro do seu salão planejado <em class="s">em uma tarde.</em></h1>
-    <p class="lead">Dinheiro, semana, clientes e posts do ano organizados numa masterclass ao vivo, com os modelos prontos pra preencher.</p>
+    <h1>O seu 2027 no&nbsp;papel <em class="s">em uma tarde.</em></h1>
+    <p class="lead">Pra trancista que atende, tem equipe ou quer dar curso. Você planeja o ano ao vivo comigo e leva planner, planilha e calendário prontos pra preencher.</p>
+    <p class="hpreco"><b>12x de R$ <span class="pi">14</span>,70</b> ou R$ <span class="pv">147</span> à vista</p>
     <div class="cta-row"><a class="btn" href="#ingresso">Quero planejar o meu 2027!</a></div>
     <p class="lotenote" id="hlote"><b>R$ 147 só até domingo, 20/12.</b> Depois, R$ 197.</p>
   </div>
 </div></header>
 
 <div class="strip" aria-hidden="true"><div id="tk"></div></div>
+
+<section class="band dark leva"><div class="wrap">
+  <div class="ctr"><span class="eyebrow">O que você vai receber</span>
+  <h2>Tudo pronto pra usar <em class="s">na segunda-feira!</em></h2></div>
+  <div class="recv2" id="recv"></div>
+</div></section>
 
 <section class="band"><div class="wrap">
   <div class="tri-row">
@@ -434,6 +452,26 @@ fbq('track','ViewContent',{content_name:'Masterclass Planejamento 2027'});
     <div class="step" style="--c:var(--lilac)"><span class="k">2</span><h3>Organizar</h3><p>A sua <b class="kw">semana</b>: dias de atendimento, dias de tarefa, <b class="kw">folga</b> e, se for o seu caso, o lugar da <b class="kw">equipe</b> ou das <b class="kw">turmas</b>.</p></div>
     <div class="step" style="--c:#FF9B7A"><span class="k">3</span><h3>Planejar</h3><p>Os <b class="kw">12 meses</b> no calendário: as datas que mexem com o seu negócio, as <b class="kw">ações</b> de cada mês e <b class="kw">o que postar</b>.</p></div>
   </div>
+</div></section>
+
+<section class="band dark" id="ingresso"><div class="wrap">
+  <p class="cdl" id="cdl">O 1º lote termina em</p>
+  <div class="cd" id="cd"><div><b id="cdd">00</b><span>dias</span></div><div><b id="cdh">00</b><span>horas</span></div><div><b id="cdm">00</b><span>min</span></div><div><b id="cds">00</b><span>seg</span></div></div>
+  <div class="kitmk" id="kitmk" aria-hidden="true"></div>
+  <div class="ticket">
+    <div class="l">
+      <span class="eyebrow">Ingresso</span>
+      <h3 style="font-size:24px;font-family:Unbounded,sans-serif">Masterclass Planejamento 2027</h3>
+      <ul id="tlist"></ul>
+    </div>
+    <div class="r">
+      <span>Domingo, 10/01/2027 <span class="pend">14h às 18h (Brasília)</span></span>
+      <span class="lote" id="lote">1º lote até 20/12</span><div class="was">De <s>R$ 897</s> por apenas</div><div class="price"><small>12x</small><span class="pi">14</span><span class="pc2">,70</span></div>
+      <span style="font-size:17px;font-weight:700">ou R$ <span class="pv">147</span> à vista</span><span class="grav">A aula fica gravada.</span><span class="up" id="up">No dia 21/12 o ingresso sobe pra R$&nbsp;197!</span>
+      <a class="btn" id="buy" href="#">Quero garantir meu ingresso agora!</a>
+    </div>
+  </div>
+  <div class="guar"><div class="seal">7<br>dias</div><p><b>Garantia de 7 dias.</b> Se você comprar e mudar de ideia, pede o reembolso dentro de 7 dias e recebe o valor de volta.</p></div>
 </div></section>
 
 <section class="scene sc-parede"><img src="img/rafa-parede.webp" alt="Rafa sorrindo olhando o celular, sentada em frente a uma parede cor de pêssego"><div class="sc-txt">
@@ -460,11 +498,6 @@ fbq('track','ViewContent',{content_name:'Masterclass Planejamento 2027'});
   </div>
 </div></section>
 
-<section class="band dark"><div class="wrap">
-  <div class="ctr"><span class="eyebrow">O que você vai receber</span>
-  <h2>Tudo pronto pra usar <em class="s">na segunda-feira!</em></h2></div>
-  <div class="recv2" id="recv"></div>
-</div></section>
 
 <section class="band dark"><div class="wrap statement">
   <h2>Não é sobre fazer mais. <em class="s">É sobre saber o que fazer em cada semana.</em></h2>
@@ -510,25 +543,6 @@ fbq('track','ViewContent',{content_name:'Masterclass Planejamento 2027'});
   <p>Criadora do Método Trancista Academy, aplicado em mais de 10 países. Historiadora pela UFMG, palestrante do TEDx e vencedora do Shark Tank Brasil: Versão Creators. Mais de 8 anos ensinando trancistas no digital.</p>
 </div></section>
 
-<section class="band dark" id="ingresso"><div class="wrap">
-  <p class="cdl" id="cdl">O 1º lote termina em</p>
-  <div class="cd" id="cd"><div><b id="cdd">00</b><span>dias</span></div><div><b id="cdh">00</b><span>horas</span></div><div><b id="cdm">00</b><span>min</span></div><div><b id="cds">00</b><span>seg</span></div></div>
-  <div class="kitmk" id="kitmk" aria-hidden="true"></div>
-  <div class="ticket">
-    <div class="l">
-      <span class="eyebrow">Ingresso</span>
-      <h3 style="font-size:24px;font-family:Unbounded,sans-serif">Masterclass Planejamento 2027</h3>
-      <ul id="tlist"></ul>
-    </div>
-    <div class="r">
-      <span>Domingo, 10/01/2027 <span class="pend">14h às 18h (Brasília)</span></span>
-      <span class="lote" id="lote">1º lote até 20/12</span><div class="was">De <s>R$ 897</s> por apenas</div><div class="price"><small>12x</small><span class="pi">14</span><span class="pc2">,70</span></div>
-      <span style="font-size:17px;font-weight:700">ou R$ <span class="pv">147</span> à vista</span><span class="up" id="up">No dia 21/12 o ingresso sobe pra R$ 197!</span>
-      <a class="btn" id="buy" href="#">Quero garantir meu ingresso agora!</a>
-    </div>
-  </div>
-  <div class="guar"><div class="seal">7<br>dias</div><p><b>Garantia de 7 dias.</b> Se você comprar e mudar de ideia, pede o reembolso dentro de 7 dias e recebe o valor de volta.</p></div>
-</div></section>
 
 <section class="band"><div class="wrap" style="max-width:820px">
   <h2>Perguntas frequentes</h2>
@@ -593,7 +607,7 @@ const R=[
 ['grid','#FF9B7A','Mapa de posts do ano','Um tema de post pra cada semana, ligado às datas do calendário, num ritmo que dá pra sustentar sozinha.','Bônus de quem está ao vivo'],
 ['chat','#C9B8FF','Prompts pra IA manter o seu plano de pé','Comandos prontos pra IA te lembrar das metas, montar a semana e revisar o mês com você.','Bônus de quem está ao vivo']];
 const MK={
-live:()=>`<div class="mk-lap"><div class="lid"><div class="scr"><div class="vid"><img src="img/rafa-live.webp" alt=""><span class="onair"><i></i>AO VIVO</span><span class="viewers">● 1.248 assistindo</span><div class="lower"><small>Masterclass</small><b>Planejamento 2027</b></div></div><div class="side"><b>Chat</b><p><em>Jéssica</em>Já tô com o planner aberto! 🫶🏾</p><p><em>Taís</em>Minha semana nunca fez tanto sentido</p><p><em>Lu</em>De Lisboa assistindo ✊🏾</p><p><em>Dri</em>Meta de março anotada!</p></div></div></div><div class="base"><span></span></div></div>`,
+live:()=>`<div class="mk-lap"><div class="lid"><div class="scr"><div class="vid"><img src="img/rafa-live.webp" alt=""><span class="onair"><i></i>AO VIVO</span><div class="lower"><small>Masterclass</small><b>Planejamento 2027</b></div></div><div class="side"><b>Nesta aula</b><p>Visão de 2027</p><p>Dinheiro e clientes</p><p>Rotina e estrutura</p><p>O ano no calendário</p></div></div></div><div class="base"><span></span></div></div>`,
 book:()=>`<div class="mk-book"><div class="pages"></div><div class="cv"><div class="ring">${'<i></i>'.repeat(9)}</div><div class="cvph"><img src="img/rafa-topo.webp" alt=""></div><div class="cvtx"><span class="kick">Braids Rafa Xavier</span><span class="pl">Planner</span><span class="yr">2027</span><span class="sub">da Trancista</span></div></div></div>`,
 cash:()=>`<div class="mk-win"><div class="bar"><i></i><i></i><i></i><span>Pra Onde Vai o Dinheiro.xlsx</span></div><table><tr><th>Dia</th><th>Entrou</th><th>Saiu</th><th>Salão</th><th>Casa</th></tr>${[['02/01','R$ 380','R$ 120','✓',''],['03/01','R$ 450','R$ 60','✓',''],['04/01','—','R$ 210','','✓'],['05/01','R$ 520','R$ 95','✓',''],['06/01','R$ 300','R$ 140','','✓']].map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}<tr class="tt"><td>Meta do mês</td><td colspan="4"><span class="prog"><span style="width:62%"></span></span> 62%</td></tr></table></div>`,
 clock:()=>`<div class="mk-phone"><div class="ph-in"><b class="pht">Minha semana</b>${[['Seg','Atendimento','c'],['Ter','Atendimento','c'],['Qua','Tarefas','l'],['Qui','Atendimento','c'],['Sex','Atendimento','c'],['Sáb','Turma','v'],['Dom','Folga','g']].map(d=>`<div class="wd"><span>${d[0]}</span><em class="${d[2]}">${d[1]}</em></div>`).join('')}</div></div>`,
@@ -613,6 +627,7 @@ const F=[
 
 ['Estou começando agora. Serve pra mim?','Serve. O jeito de planejar é o mesmo, só o tamanho muda. Você entra em 2027 com a rotina, o caixa e o conteúdo organizados desde o começo.'],
 ['Onde e quando acontece a aula?','Online e ao vivo, no domingo, 10 de janeiro, das 14h às 18h (horário de Brasília). O link chega pra você depois da compra.'],
+['A aula fica gravada?','Fica. Se você não conseguir ficar as quatro horas no domingo, dá pra assistir depois. Só os três bônus são de quem está ao vivo.'],
 ['Quando recebo os materiais?','No dia da aula, pra você preencher junto comigo.'],
 ['Até quando posso comprar?','O 1º lote, por R$ 147, vai até as 23h59 de 20 de dezembro. Depois o ingresso passa pra R$ 197 e fica à venda até o dia 10, antes de a aula começar.'],
 ['Quanto tempo dura a aula?','Quatro horas, com perguntas ao vivo no final. Dá pra fazer pausa entre as partes.'],
@@ -627,6 +642,9 @@ if(!lote1){$('up').remove();$('hlote')&&$('hlote').remove();$('lote').textConten
 function put(pre,s){$(pre+'d').textContent=p2(Math.floor(s/86400));$(pre+'h').textContent=p2(Math.floor(s%86400/3600));$(pre+'m').textContent=p2(Math.floor(s%3600/60));$(pre+'s').textContent=p2(s%60)}
 function tick(){const tgt=Date.now()<=LOTE?LOTE:END,s=Math.max(0,Math.floor((tgt-Date.now())/1000));if($('hd'))put('h',s);$('cdd').textContent=p2(Math.floor(s/86400));$('cdh').textContent=p2(Math.floor(s%86400/3600));$('cdm').textContent=p2(Math.floor(s%3600/60));$('cds').textContent=p2(s%60)}
 tick();setInterval(tick,1000);
+const ev=(n,d)=>{if(window.fbq)fbq('trackCustom',n,d)};
+document.querySelectorAll('a.btn').forEach(b=>b.addEventListener('click',()=>ev(b.id==='buy'?'CliqueComprar':'CliqueVerIngresso',{botao:b.textContent.trim()})));
+if('IntersectionObserver' in window){const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){ev('ViuPreco');io.disconnect()}},{threshold:1});io.observe(document.querySelector('.ticket .price'))}
 const fl=$('float'),tk=$('ingresso');
 addEventListener('scroll',()=>{const r=tk.getBoundingClientRect();fl.classList.toggle('on',scrollY>innerHeight*.8&&(r.top>innerHeight||r.bottom<0))},{passive:true});
 }
