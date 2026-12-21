@@ -568,7 +568,7 @@ fbq('track','ViewContent',{content_name:'Masterclass Planejamento 2027'});
 </div></section>
 
 <section class="band dark" id="ingresso"><div class="wrap">
-  <p class="cdl" id="cdl">O 1º lote termina em</p>
+  <p class="cdl" id="cdl">As vendas encerram em</p>
   <div class="cd" id="cd"><div><b id="cdd">00</b><span>dias</span></div><div><b id="cdh">00</b><span>horas</span></div><div><b id="cdm">00</b><span>min</span></div><div><b id="cds">00</b><span>seg</span></div></div>
   <div class="kitmk" id="kitmk" aria-hidden="true"></div>
   <div class="ticket">
@@ -579,7 +579,7 @@ fbq('track','ViewContent',{content_name:'Masterclass Planejamento 2027'});
     </div>
     <div class="r">
       <span>Domingo, 10/01/2027 <span class="pend">14h às 18h (Brasília)</span></span>
-      <span class="lote" id="lote">1º lote até 20/12</span><div class="was">De <s>R$ 897</s> por apenas</div><div class="price"><small>12x</small><span class="pi">14</span><span class="pc2">,70</span></div>
+      <span class="lote" id="lote">Ingresso</span><div class="was">De <s>R$ 897</s> por apenas</div><div class="price"><small>12x</small><span class="pi">14</span><span class="pc2">,70</span></div>
       <span style="font-size:17px;font-weight:700">ou R$ <span class="pv">147</span> à vista</span><span class="grav">A aula fica gravada.</span><span class="up" id="up">No dia 21/12 o ingresso sobe pra R$&nbsp;197!</span>
       <a class="btn" id="buy" href="#">Quero garantir meu ingresso agora!</a>
     </div>
@@ -760,18 +760,18 @@ const F=[
 ['Onde e quando acontece a aula?','Online e ao vivo, no domingo, 10 de janeiro, das 14h às 18h (horário de Brasília). O link chega pra você depois da compra.'],
 ['A aula fica gravada?','Fica. Se você não conseguir ficar as quatro horas no domingo, dá pra assistir depois. Só os três bônus são de quem está ao vivo.'],
 ['Quando recebo os materiais?','No dia da aula, pra você preencher junto comigo.'],
-['Até quando posso comprar?','O 1º lote, por R$ 147, vai até as 23h59 de 20 de dezembro. Depois o ingresso passa pra R$ 197 e fica à venda até o dia 10, antes de a aula começar.'],
+['Até quando posso comprar?','O ingresso fica à venda até o dia 10 de janeiro, antes de a aula começar.'],
 ['Quanto tempo dura a aula?','Quatro horas, com perguntas ao vivo no final. Dá pra fazer pausa entre as partes.'],
 ['E se eu me arrepender?','Você tem 7 dias de garantia. Pede o reembolso nesse prazo e recebe o valor de volta.'],
 ['Preciso entender de tecnologia?','Não. Se você usa WhatsApp e Instagram, consegue acompanhar. Tudo vem pronto pra preencher.']];
 $('faq').innerHTML=F.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
 
 const LOTE=Date.parse('2026-12-20T23:59:59-03:00'),END=Date.parse('2027-01-10T14:00:00-03:00'),p2=x=>String(x).padStart(2,'0');
-const lote1=Date.now()<=LOTE;
+const lote1=true;/* 20/12: Rafa segurou R$ 147 sem data nova */
 document.querySelectorAll('.pv').forEach(e=>e.textContent=lote1?'147':'197');document.querySelectorAll('.pi').forEach(e=>e.textContent=lote1?'14':'19');
-if(!lote1){$('up').remove();$('hlote')&&$('hlote').remove();$('lote').textContent='2º lote';$('cdl').textContent='As vendas encerram em';$('hl')&&($('hl').textContent='As vendas encerram em')}
+if(true){$('up').remove();$('hlote')&&$('hlote').remove();$('lote').textContent='Ingresso';$('cdl').textContent='As vendas encerram em';$('hl')&&($('hl').textContent='As vendas encerram em')}
 function put(pre,s){$(pre+'d').textContent=p2(Math.floor(s/86400));$(pre+'h').textContent=p2(Math.floor(s%86400/3600));$(pre+'m').textContent=p2(Math.floor(s%3600/60));$(pre+'s').textContent=p2(s%60)}
-function tick(){const tgt=Date.now()<=LOTE?LOTE:END,s=Math.max(0,Math.floor((tgt-Date.now())/1000));if($('hd'))put('h',s);$('cdd').textContent=p2(Math.floor(s/86400));$('cdh').textContent=p2(Math.floor(s%86400/3600));$('cdm').textContent=p2(Math.floor(s%3600/60));$('cds').textContent=p2(s%60)}
+function tick(){const tgt=END,s=Math.max(0,Math.floor((tgt-Date.now())/1000));if($('hd'))put('h',s);$('cdd').textContent=p2(Math.floor(s/86400));$('cdh').textContent=p2(Math.floor(s%86400/3600));$('cdm').textContent=p2(Math.floor(s%3600/60));$('cds').textContent=p2(s%60)}
 tick();setInterval(tick,1000);
 const ev=(n,d)=>{if(window.fbq)fbq('trackCustom',n,Object.assign({abertura:ABK},d||{}))};ev('Abertura');
 document.querySelectorAll('a.btn').forEach(b=>b.addEventListener('click',()=>ev(b.id==='buy'?'CliqueComprar':'CliqueVerIngresso',{botao:b.textContent.trim()})));
