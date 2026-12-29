@@ -505,6 +505,11 @@ b.kw{color:var(--coral2);font-weight:800}
 .m10 p{font:400 15px/1.45 "DM Sans";color:var(--soft);margin:6px 4px 0}
 @media (min-width:821px){.sw10{margin:6px 0 0}.row10{display:grid;grid-template-columns:repeat(4,1fr);overflow:visible;padding:4px 0 14px}.m10{max-width:none}.sw10 .h7sw span{display:none}}
 @media (prefers-reduced-motion:reduce){.rv7{opacity:1;transform:none}}
+.tks{display:grid;gap:22px;max-width:880px;margin:0 auto}.tks .ticket{margin:0;width:100%}
+.tktag{display:inline-block;background:var(--coral);color:var(--night);font:800 12px Unbounded,sans-serif;letter-spacing:.06em;text-transform:uppercase;border-radius:99px;padding:6px 12px;margin-bottom:12px}
+.tkc{box-shadow:0 0 0 3px var(--lime)}.tke .r{background:#EDE6F5}.tke .price{font-size:56px!important}.tke .btn{background:var(--night)}
+.ticket ul li span{line-height:1.35}@media (max-width:820px){.tks .ticket .r{order:0;border-bottom:0!important;border-top:3px dashed var(--night)!important}}
+.up2{text-align:center;margin:4px 0 0;color:var(--lime);font-weight:700;font-size:15px}
 </style>
 <!-- Meta Pixel -->
 <script>
@@ -544,21 +549,37 @@ fbq('track','ViewContent',{content_name:'Masterclass Planejamento 2027'});
 </div></section>
 
 <section class="band dark" id="ingresso"><div class="wrap">
-  <p class="cdl" id="cdl">O preço de R$ 97 termina em</p>
+  <p class="cdl" id="cdl">Esses preços terminam em</p>
   <div class="cd" id="cd"><div><b id="cdd">00</b><span>dias</span></div><div><b id="cdh">00</b><span>horas</span></div><div><b id="cdm">00</b><span>min</span></div><div><b id="cds">00</b><span>seg</span></div></div>
   <div class="kitmk" id="kitmk" aria-hidden="true"></div>
-  <div class="ticket">
+  <div class="tks">
+  <div class="ticket tkc">
     <div class="l">
-      <span class="eyebrow">Ingresso</span>
-      <h3 style="font-size:24px;font-family:Unbounded,sans-serif">Masterclass Planejamento 2027</h3>
-      <ul id="tlist"></ul>
+      <span class="tktag">Recomendado</span>
+      <span class="eyebrow">Ingresso completo</span>
+      <h3 style="font-size:24px;font-family:Unbounded,sans-serif">Masterclass + <em>kit completo do ano</em></h3>
+      <ul><li><span>Aula ao vivo de 4 horas no domingo, 10/01, com tempo pras suas perguntas</span></li><li><span>Gravação da aula pra você rever quando precisar</span></li><li><span>Planner 2027 da Trancista, no celular e pra imprimir, com manual passo a passo</span></li><li><span>7 exercícios de dona pra enxergar o seu salão antes de planejar</span></li><li><span>Planilha Pra Onde Vai o Dinheiro: o que entra, o que sai e quanto fica pra você</span></li><li><span>Semana-modelo da Trancista: quando atender, quando folgar e a sua hora de dona</span></li><li><span>Calendário da Trancista 2027 com os meses cheios, normais e parados</span></li><li><span>Mapa de clientes e roteiros de retorno, pra não depender da cliente chamar</span></li><li><span>Mapa de posts dos 12 meses, pra saber o que postar em cada época</span></li><li><span>Prompts prontos pra IA te ajudar a manter o plano de pé</span></li><li><span>Grupo de apoio pra tirar as suas dúvidas</span></li><li class="tot"><span>Tudo isso valeria</span><s>R$ 897</s></li></ul>
     </div>
     <div class="r">
       <span>Domingo, 10/01/2027 <span class="pend">14h às 18h (Brasília)</span></span>
-      <span class="lote" id="lote">R$ 97 até domingo, 03/01</span><div class="was">De <s>R$ 897</s> por apenas</div><div class="price"><small>12x</small><span class="pi">9</span><span class="pc2">,70</span></div>
-      <span style="font-size:17px;font-weight:700">ou R$ <span class="pv">97</span> à vista</span><span class="grav">A aula fica gravada.</span><span class="up" id="up">No dia 04/01 o ingresso sobe pra R$&nbsp;197!</span>
-      <a class="btn" id="buy" href="#">Quero garantir meu ingresso agora!</a>
+      <span class="lote lt">R$ 147 até domingo, 03/01</span><div class="was">De <s>R$ 897</s> por apenas</div><div class="price"><small>12x</small><span id="piC">14</span><span class="pc2">,70</span></div>
+      <span style="font-size:17px;font-weight:700">ou R$ <span id="pvC">147</span> à vista</span><span class="grav">Com a gravação da aula.</span>
+      <a class="btn" id="buyc" data-buy="c" href="#">Quero o ingresso completo</a>
     </div>
+  </div>
+  <div class="ticket tke">
+    <div class="l">
+      <span class="eyebrow">Ingresso essencial</span>
+      <h3 style="font-size:24px;font-family:Unbounded,sans-serif">Masterclass <em>ao vivo</em></h3>
+      <ul><li><span>Aula ao vivo de 4 horas no domingo, 10/01, com tempo pras suas perguntas</span></li><li><span>Planner 2027 da Trancista, no celular e pra imprimir, com manual passo a passo</span></li><li><span>7 exercícios de dona pra enxergar o seu salão antes de planejar</span></li><li><span>Garantia de 7 dias</span></li></ul>
+    </div>
+    <div class="r">
+      <span class="lote lt">R$ 97 até domingo, 03/01</span><div class="price"><small>12x</small><span id="piE">9</span><span class="pc2">,70</span></div>
+      <span style="font-size:17px;font-weight:700">ou R$ <span id="pvE">97</span> à vista</span><span class="grav">Sem a gravação e sem os outros materiais.</span>
+      <a class="btn" id="buy" href="#">Quero o ingresso essencial</a>
+    </div>
+  </div>
+  <p class="up2" id="up">No dia 04/01 os dois ingressos sobem de preço!</p>
   </div>
   <div class="guar"><div class="seal">7<br>dias</div><p><b>Garantia de 7 dias.</b> Se você comprar e mudar de ideia, pede o reembolso dentro de 7 dias e recebe o valor de volta.</p></div>
 </div></section>
@@ -670,8 +691,8 @@ fbq('track','ViewContent',{content_name:'Masterclass Planejamento 2027'});
 <script>
 {
 const $=id=>document.getElementById(id);
-const BUY=(()=>{const u=new URL('https://pay.kiwify.com.br/OTqm1zM'),q=new URLSearchParams(location.search);q.forEach((v,k)=>{if(/^(utm_|src$|sck$|fbclid$)/.test(k))u.searchParams.set(k,v)});if(!u.searchParams.has('utm_source')&&!u.searchParams.has('src'))u.searchParams.set('src','organico');return u.toString()})();
-$('buy').href=BUY;document.querySelectorAll('[data-buy]').forEach(a=>a.href=BUY);
+const mkB=c=>{const u=new URL('https://pay.kiwify.com.br/'+c),q=new URLSearchParams(location.search);q.forEach((v,k)=>{if(/^(utm_|src$|sck$|fbclid$)/.test(k))u.searchParams.set(k,v)});if(!u.searchParams.has('utm_source')&&!u.searchParams.has('src'))u.searchParams.set('src','organico');return u.toString()},BUY=mkB('OTqm1zM'),BUYC=mkB('OV1DBFF');
+$('buy').href=BUY;document.querySelectorAll('[data-buy]').forEach(a=>a.href=a.dataset.buy==='c'?BUYC:BUY);
 const q0=new URLSearchParams(location.search);
 const AB={
 geral:{hook:'Não falta trabalho no seu salão. Falta o ano na sua frente.',h1:'Aprenda a crescer seu salão sem se sentir <em>sufocada</em> financeiramente e <em>esgotada</em> de trabalho.',note:['Você sai com','quanto precisa entrar','a folga na agenda','o ano no calendário'],ah:['Decidir tudo em cima da hora, sem folga na agenda.','O ano no calendário <em>e a folga marcada.</em>']},
@@ -745,13 +766,12 @@ const IC={live:'<circle cx="12" cy="12" r="3"/><path d="M6.3 6.3a8 8 0 0 0 0 11.
 const svg=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>`;
 const sm=[['book','Planner 2027 da Trancista','As metas com o número de cada uma.'],['cash','Planilha do Dinheiro','O caixa do salão separado do de casa.'],['clock','Semana-modelo','Atendimento, tarefa e folga no lugar.'],['cal','Calendário 2027','As datas que mexem com o seu salão.']];
 const bn=[['users','Mapa de clientes e mensagens prontas pra chamar cada uma'],['grid','Mapa de posts do ano, um tema por semana'],['chat','Prompts pra IA te lembrar das metas e revisar o mês']];
-$('recv').innerHTML=`<div class="b8 main rv7"><img src="img/rafa-live.webp" alt="Rafa sorrindo entre plantas"><div class="b7top"><span class="b7ic">${svg('live')}</span><span class="b7n">01</span></div><div class="b7tx"><span class="onair7"><i></i>Dom 10/01 · 14h às 18h</span><h3>Aula ao vivo <em>de 4 horas</em></h3><p>Com tempo pras suas perguntas. Fica gravada.</p></div></div>`
+$('recv').innerHTML=`<div class="b8 main rv7"><img src="img/rafa-live.webp" alt="Rafa sorrindo entre plantas"><div class="b7top"><span class="b7ic">${svg('live')}</span><span class="b7n">01</span></div><div class="b7tx"><span class="onair7"><i></i>Dom 10/01 · 14h às 18h</span><h3>Aula ao vivo <em>de 4 horas</em></h3><p>Com tempo pras suas perguntas. A gravação vem no ingresso completo.</p></div></div>`
 +`<div class="sw10"><p class="h7sw">Os modelos chegam prontos pra preencher · arraste <span>→</span></p><div class="row10">${sm.map((r,i)=>`<div class="m10"><div class="im10"><img src="img/mk-${['planner','planilha','semana','calendario'][i]}.webp" alt="${r[1]}" loading="lazy"></div><div class="b7top"><span class="b7n">${String(i+2).padStart(2,'0')}</span></div><h3>${r[1]}</h3><p>${r[2]}</p></div>`).join('')}</div></div>`
-+`<div class="b8 bon rv7"><span class="b7tag">Bônus de quem está ao vivo</span>${bn.map((b,i)=>`<div class="bl8"><span class="b7ic">${svg(b[0])}</span><p><span class="b7n">${String(i+6).padStart(2,'0')}</span> ${b[1]}</p></div>`).join('')}</div>`;
++`<div class="b8 bon rv7"><span class="b7tag">Bônus do ingresso completo</span>${bn.map((b,i)=>`<div class="bl8"><span class="b7ic">${svg(b[0])}</span><p><span class="b7n">${String(i+6).padStart(2,'0')}</span> ${b[1]}</p></div>`).join('')}</div>`;
 const io7=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io7.unobserve(e.target)}}),{threshold:.15});document.querySelectorAll('.rv7').forEach(e=>io7.observe(e));
 $('kitmk').innerHTML=MK.book()+MK.live()+MK.clock();
 
-$('tlist').innerHTML=[['Masterclass ao vivo de 4 horas',297],['Planner 2027 da Trancista',87],['Planilha Pra Onde Vai o Dinheiro',67],['Semana-modelo da Trancista',57],['Calendário da Trancista 2027',97],['Bônus: mapa de clientes e roteiros de retorno',107],['Bônus: mapa de posts do ano',67],['Bônus: prompts pra IA manter o plano de pé',118]].map(x=>`<li><span>${x[0]}</span><s>R$ ${x[1]}</s></li>`).join('')+'<li class="tot"><span>Tudo isso valeria</span><s>R$ 897</s></li>';
 
 const F=[
 ['Não tenho nenhum número de 2026. Consigo acompanhar?','Consegue. A gente parte do que você lembra de cabeça, como as suas contas fixas e quanto entrou num mês bom e num mês fraco. A planilha já vem pronta pra você começar a anotar dali pra frente.'],
@@ -760,9 +780,10 @@ const F=[
 
 ['Estou começando agora. Serve pra mim?','Serve. O jeito de planejar é o mesmo, só o tamanho muda. Você entra em 2027 com a rotina, o caixa e o conteúdo organizados desde o começo.'],
 ['Onde e quando acontece a aula?','Online e ao vivo, no domingo, 10 de janeiro, das 14h às 18h (horário de Brasília). O link chega pra você depois da compra.'],
-['A aula fica gravada?','Fica. Se você não conseguir ficar as quatro horas no domingo, dá pra assistir depois. Só os três bônus são de quem está ao vivo.'],
-['Quando recebo os materiais?','No dia da aula, pra você preencher junto comigo.'],
-['Até quando posso comprar?','O preço de R$ 97 vale até as 23h59 de domingo, 03/01. A partir de 04/01 o ingresso passa pra R$ 197 e fica à venda até o dia 10, antes de a aula começar.'],
+['A aula fica gravada?','No ingresso completo, fica. Se você não conseguir ficar as quatro horas no domingo, assiste depois. O ingresso essencial é pra quem vai estar ao vivo.'],
+['Quando recebo os materiais?','No dia da aula, pra você preencher junto comigo. O ingresso essencial leva o planner e o completo leva todos os materiais.'],
+['Qual a diferença entre os dois ingressos?','Os dois dão a aula ao vivo e o planner. O completo soma a gravação, a planilha, a semana-modelo, o calendário, os mapas de clientes e de posts, os prompts e o grupo de apoio.'],
+['Até quando posso comprar?','Os preços de R$ 97 (essencial) e R$ 147 (completo) valem até as 23h59 de domingo, 03/01. A partir de 04/01 os ingressos sobem de preço e ficam à venda até o dia 10, antes de a aula começar.'],
 ['Quanto tempo dura a aula?','Quatro horas, com perguntas ao vivo no final. Dá pra fazer pausa entre as partes.'],
 ['E se eu me arrepender?','Você tem 7 dias de garantia. Pede o reembolso nesse prazo e recebe o valor de volta.'],
 ['Preciso entender de tecnologia?','Não. Se você usa WhatsApp e Instagram, consegue acompanhar. Tudo vem pronto pra preencher.']];
@@ -770,8 +791,8 @@ $('faq').innerHTML=F.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></
 
 const LOTE=Date.parse('2027-01-03T23:59:59-03:00'),END=Date.parse('2027-01-10T14:00:00-03:00'),p2=x=>String(x).padStart(2,'0');
 const lote1=Date.now()<=LOTE;const dBR=t=>new Date(t-3*36e5).toISOString().slice(0,10),dl=lote1?(Date.parse(dBR(LOTE))-Date.parse(dBR(Date.now())))/864e5:-1;
-document.querySelectorAll('.pv').forEach(e=>e.textContent=lote1?'97':'197');document.querySelectorAll('.pi').forEach(e=>e.textContent=lote1?'9':'19');
-if(lote1&&dl<=1){$('cdl').textContent=dl===0?'O preço de R$ 97 termina hoje':'O preço de R$ 97 termina amanhã'}if(!lote1){$('up').remove();$('hlote')&&$('hlote').remove();$('lote').textContent='Ingresso';$('cdl').textContent='As vendas encerram em';$('hl')&&($('hl').textContent='As vendas encerram em')}
+if(!lote1){$('pvE').textContent='147';$('piE').textContent='14';$('pvC').textContent='197';$('piC').textContent='19';document.querySelectorAll('.lt').forEach(e=>e.textContent='Até o dia 10')}
+if(lote1&&dl<=1){$('cdl').textContent=dl===0?'Esses preços terminam hoje':'Esses preços terminam amanhã'}if(!lote1){$('up').remove();$('hlote')&&$('hlote').remove();$('cdl').textContent='As vendas encerram em';$('hl')&&($('hl').textContent='As vendas encerram em')}
 function put(pre,s){$(pre+'d').textContent=p2(Math.floor(s/86400));$(pre+'h').textContent=p2(Math.floor(s%86400/3600));$(pre+'m').textContent=p2(Math.floor(s%3600/60));$(pre+'s').textContent=p2(s%60)}
 function tick(){const tgt=Date.now()<=LOTE?LOTE:END,s=Math.max(0,Math.floor((tgt-Date.now())/1000));if($('hd'))put('h',s);$('cdd').textContent=p2(Math.floor(s/86400));$('cdh').textContent=p2(Math.floor(s%86400/3600));$('cdm').textContent=p2(Math.floor(s%3600/60));$('cds').textContent=p2(s%60)}
 tick();setInterval(tick,1000);
