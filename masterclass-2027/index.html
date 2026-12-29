@@ -539,6 +539,11 @@ b.kw{color:var(--coral2);font-weight:800}
 .cmt2{text-align:center;font-size:13px;color:#7a7286;margin:-6px 0 6px}.cmh em{font-size:7px!important;letter-spacing:0;padding:3px 5px!important;white-space:nowrap}
 .cmh,.cmp .cr summary{grid-template-columns:minmax(0,1fr) 80px 80px;column-gap:6px}.cmp .cr summary span{justify-content:space-between}.cmp .cr summary span:after{margin-left:auto;width:14px;text-align:center;flex:none}.cmh .cc em{font-size:6.5px!important;padding:3px 4px!important}
 @media (min-width:821px){.cmh,.cmp .cr summary{grid-template-columns:minmax(0,1fr) 120px 120px}}
+.h7note{width:206px;top:78px;padding:14px 14px 10px}.h7note b{font-size:20px;margin-bottom:6px}.h7note p{font-size:17px;line-height:25px}
+@media (min-width:821px){.h7ph{max-width:820px;-webkit-mask-image:linear-gradient(180deg,#000 0,#000 50%,rgba(0,0,0,.8) 64%,rgba(0,0,0,.42) 79%,rgba(0,0,0,.12) 91%,transparent 100%),linear-gradient(90deg,transparent 0,rgba(0,0,0,.35) 9%,#000 24%,#000 76%,rgba(0,0,0,.35) 91%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,#000 0,#000 50%,rgba(0,0,0,.8) 64%,rgba(0,0,0,.42) 79%,rgba(0,0,0,.12) 91%,transparent 100%),linear-gradient(90deg,transparent 0,rgba(0,0,0,.35) 9%,#000 24%,#000 76%,rgba(0,0,0,.35) 91%,transparent 100%);mask-composite:intersect}.h7ph img{width:100%;left:0;top:-200px}.h7note{right:24px;top:110px;width:230px}.h7note p{font-size:19px;line-height:27px}.h7note b{font-size:22px}}
+@media (max-width:820px){.h7ph img{width:140%;left:-20%;top:-42vw}.h7note{right:8px;width:206px;top:72px}.h7note p{font-size:16px;line-height:24px}}
+@media (min-width:821px){.h7note{width:250px}}
+@media (min-width:821px){.h7ph{-webkit-mask-image:linear-gradient(180deg,#000 0,#000 50%,rgba(0,0,0,.8) 64%,rgba(0,0,0,.42) 79%,rgba(0,0,0,.12) 91%,transparent 100%)!important;mask-image:linear-gradient(180deg,#000 0,#000 50%,rgba(0,0,0,.8) 64%,rgba(0,0,0,.42) 79%,rgba(0,0,0,.12) 91%,transparent 100%)!important}.h7ph img{-webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.35) 9%,#000 24%,#000 76%,rgba(0,0,0,.35) 91%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.35) 9%,#000 24%,#000 76%,rgba(0,0,0,.35) 91%,transparent 100%)}.h7note{right:60px!important}}
 </style>
 <!-- Meta Pixel -->
 <script>
@@ -559,12 +564,11 @@ fbq('track','ViewContent',{content_name:'Masterclass Planejamento 2027'});
 
 <header class="h7">
   <div class="h7ph"><img src="img/rafa-f7.webp" alt="Rafa sorrindo, de tranças, numa varanda com plantas">
-    <div class="h7note" id="hnote"></div>
   </div>
   <div class="wrap h7tx">
     <p class="ln7 h7eb">Masterclass ao vivo · 10/01</p>
     <h1 id="h1"></h1>
-    <p class="h7pills"><span class="pd">DOM 10/01</span><span>14h às 18h · ao vivo e gravada</span></p>
+    <p class="h7pills"><span class="pd">DOM 10/01</span><span>14h às 18h · ao vivo e online</span></p>
     <a class="btn h7btn" id="buyh" href="#ingresso">Quero o meu ingresso</a>
   </div>
 </header>
@@ -705,14 +709,14 @@ const mkB=c=>{const u=new URL('https://pay.kiwify.com.br/'+c),q=new URLSearchPar
 $('buy').href=BUY;document.querySelectorAll('[data-buy]').forEach(a=>a.href=a.dataset.buy==='c'?BUYC:BUY);
 const q0=new URLSearchParams(location.search);
 const AB={
-geral:{hook:'Não falta trabalho no seu salão. Falta o ano na sua frente.',h1:'Aprenda a crescer seu salão sem se sentir <em>sufocada</em> financeiramente e <em>esgotada</em> de trabalho.',note:['Você sai com','quanto precisa entrar','a folga na agenda','o ano no calendário'],ah:['Decidir tudo em cima da hora, sem folga na agenda.','O ano no calendário <em>e a folga marcada.</em>']},
-improviso:{hook:'Reserve o dia 10 pro seu salão sair do improviso.',h1:'Deixe a <em>bagunça financeira</em> do seu salão para trás: comece 2027 dominando a gestão para trancistas.',note:['Você sai com','o caixa separado','quanto precisa entrar','quem chamar no mês'],ah:['Descobrir no fim do mês pra onde foi o dinheiro.','Saber em janeiro <em>quanto precisa entrar.</em>']},
-ensinar:{hook:'Te pedem curso de tranças e a sua primeira turma nunca sai do papel?',h1:'Aprenda a organizar suas turmas de tranças em 2027 <em>sem precisar largar</em> as suas clientes.',note:['Minha 1ª turma','em que mês ela cabe','os dias de aula','sem largar as clientes'],ah:['Deixar a primeira turma pro ano que vem.','A 1ª turma <em>com mês marcado.</em>']},
-dinheiro:{hook:'Entra dinheiro no salão o mês inteiro e você nunca vê a cor dele?',h1:'Deixe a <em>bagunça financeira</em> do seu salão para trás: comece 2027 dominando a gestão para trancistas.',note:['Você sai com','o caixa separado','quanto precisa entrar','o seu salário definido'],ah:['Ver o dinheiro entrar e sumir no mesmo mês.','O caixa do salão <em>separado do de casa.</em>']}};
+geral:{hook:'Não falta trabalho no seu salão. Falta o ano na sua frente.',h1:'Organize todo o seu salão sem viver <em>sufocada</em>.',note:['Em 4 horas, você sai com','quanto precisa entrar por mês','o seu salário separado','a semana com folga marcada','o plano de clientes do ano','o que postar nos 12 meses','o ano todo no calendário'],ah:['Decidir tudo em cima da hora, sem folga na agenda.','O ano no calendário <em>e a folga marcada.</em>']},
+improviso:{hook:'Reserve o dia 10 pro seu salão sair do improviso.',h1:'Deixe a <em>bagunça financeira</em> do seu salão para trás: comece 2027 dominando a gestão para trancistas.',note:['Em 4 horas, você sai com','o caixa separado do de casa','quanto precisa entrar por mês','quem chamar em cada mês','a semana com folga marcada','metas com número pra 2027','o ano todo no calendário'],ah:['Descobrir no fim do mês pra onde foi o dinheiro.','Saber em janeiro <em>quanto precisa entrar.</em>']},
+ensinar:{hook:'Te pedem curso de tranças e a sua primeira turma nunca sai do papel?',h1:'Organize suas turmas de tranças <em>sem largar</em> as suas clientes.',note:['Em 4 horas, você sai com','o mês da sua 1ª turma','os dias de aula na agenda','horário pras suas clientes','quanto precisa entrar por mês','a semana com folga marcada','o ano todo no calendário'],ah:['Deixar a primeira turma pro ano que vem.','A 1ª turma <em>com mês marcado.</em>']},
+dinheiro:{hook:'Entra dinheiro no salão o mês inteiro e você nunca vê a cor dele?',h1:'Deixe a <em>bagunça financeira</em> do seu salão para trás: comece 2027 dominando a gestão para trancistas.',note:['Em 4 horas, você sai com','o caixa separado do de casa','o seu salário definido','quanto precisa entrar por mês','metas com número pra 2027','o plano de clientes do ano','o ano todo no calendário'],ah:['Ver o dinheiro entrar e sumir no mesmo mês.','O caixa do salão <em>separado do de casa.</em>']}};
 const adk=((q0.get('utm_content')||'')+' '+(q0.get('utm_campaign')||'')).toUpperCase();
 const ABK=/ENSINAR|PROFESSORA|TURMA|\bB5(V\d)?\b|\bR3(V\d)?\b/.test(adk)?'ensinar':/RESERVE|IMPROVISO|\bB1(V\d)?\b/.test(adk)?'improviso':/DINHEIRO|\bR2(V\d)?\b/.test(adk)?'dinheiro':'geral';
 $('h1').innerHTML=AB[ABK].h1;
-$('hnote').innerHTML='<b>'+AB[ABK].note[0]+'</b>'+AB[ABK].note.slice(1).map(x=>'<p>'+x+'</p>').join('');
+
 
 
 const T=['Dinheiro organizado','Semana-modelo','Clientes organizadas','Posts do ano decididos','Ano no calendário','Ao vivo no dia 10'];
@@ -755,7 +759,7 @@ users:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><cir
 chat:'<path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.5A8 8 0 1 1 21 12z"/>',
 cash:'<rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/>'};
 const R=[
-['live','#FF6A3D','Masterclass ao vivo de 4 horas','Domingo, 10/01, das 14h às 18h, com tempo pras suas perguntas. Fica gravada.','',1],
+['live','#FF6A3D','Masterclass ao vivo de 4 horas','Domingo, 10/01, das 14h às 18h, com tempo pras suas perguntas. A gravação vem no ingresso completo.','',1],
 ['book','#C9B8FF','Planner 2027 da Trancista','As metas de 2027 com o número de cada uma. Pra imprimir ou usar no celular.'],
 ['cash','#E2F36A','Planilha Pra Onde Vai o Dinheiro','O dinheiro do salão separado do de casa e quanto precisa entrar no mês.'],
 ['clock','#FF9B7A','Semana-modelo da Trancista','Dias de atendimento, de tarefa e de folga, pra quem atende sozinha, tem equipe ou dá aula.'],
