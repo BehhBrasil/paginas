@@ -591,7 +591,7 @@ fbq('track','ViewContent',{content_name:'Masterclass Planeamento 2027 PT'});
   <div class="kitmk" id="kitmk" aria-hidden="true"></div>
   <div class="ticket ptk">
     <div class="l"><span class="eyebrow">Bilhete completo</span><h3>Masterclass Planeamento 2027</h3><ul><li><span>Aula ao vivo de 4 horas</span></li><li><span>Gravação da aula</span></li><li><span>Planner 2027 com manual</span></li><li><span>7 exercícios de dona</span></li><li><span>Folha de cálculo do dinheiro</span></li><li><span>Semana-modelo</span></li><li><span>Calendário 2027</span></li><li><span>Mapa de clientes e mensagens de retorno</span></li><li><span>Mapa de publicações do ano</span></li><li><span>Prompts para IA</span></li><li><span>Grupo de apoio para dúvidas</span></li></ul></div>
-    <div class="r"><span><b>Domingo, 10/01/2027</b><br>17h às 21h (hora de Lisboa)</span><div class="price"><span>87</span><small>€</small></div><span style="font-weight:700">pagamento único, com tudo incluído</span><a class="btn" id="buy" href="#">Quero o meu bilhete</a></div>
+    <div class="r"><span><b>Domingo, 10/01/2027</b><br>17h às 21h (hora de Lisboa)</span><div class="price"><span id="prc">37</span><small>€</small></div><p class="lotenote" id="prnota" style="margin:0;line-height:1.45"><b style="color:inherit">Preço válido até domingo, 03/01.</b><br>A partir de 04/01 passa a € 57.</p><span style="font-weight:700">pagamento único, com tudo incluído</span><a class="btn" id="buy" href="#">Quero o meu bilhete</a></div>
   </div>
   <div class="guar"><div class="seal">7<br>dias</div><p><b>Garantia de 7 dias.</b> Se comprar e mudar de ideias, pede o reembolso dentro de 7 dias e recebe o valor de volta.</p></div>
 </div></section>
@@ -703,7 +703,8 @@ fbq('track','ViewContent',{content_name:'Masterclass Planeamento 2027 PT'});
 <script>
 {
 const $=id=>document.getElementById(id);
-const BUY=(()=>{const u=new URL('https://pay.kiwify.com/kjd3KSn'),q=new URLSearchParams(location.search);q.forEach((v,k)=>{if(/^(utm_|src$|sck$|fbclid$)/.test(k))u.searchParams.set(k,v)});if(!u.searchParams.has('utm_source')&&!u.searchParams.has('src'))u.searchParams.set('src','organico-pt');return u.toString()})();
+const LOTE2=Date.now()>=Date.UTC(2027,0,4);if(LOTE2){$('prc').textContent='57';$('prnota').remove()}
+const BUY=(()=>{const u=new URL('https://pay.kiwify.com/'+(LOTE2?'VXNcoLs':'PyNmGlx')),q=new URLSearchParams(location.search);q.forEach((v,k)=>{if(/^(utm_|src$|sck$|fbclid$)/.test(k))u.searchParams.set(k,v)});if(!u.searchParams.has('utm_source')&&!u.searchParams.has('src'))u.searchParams.set('src','organico-pt');return u.toString()})();
 $('buy').href=BUY;
 const q0=new URLSearchParams(location.search);
 const AB={
